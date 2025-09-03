@@ -1,0 +1,25 @@
+h1 { 
+    
+    background-color: darkgoldenrod;
+    display: inline;
+    position: relative;
+}
+
+p { 
+    background-color: rgb(148, 60, 60);
+    position: relative; 
+    left: 60px;
+}
+#box {
+    background-color: blue;
+    width: 400px;
+    height: 400px;
+    position: absolute;
+}
+#one {
+    background-color: chartreuse;
+    position: fixed;
+    bottom: 50px;
+    left: 50px;
+   
+}

@@ -1,0 +1,34 @@
+
+p {
+    color: brown;
+    text-align: center;
+}
+.first {
+    font-size: 20px;
+}
+#four{
+    background-color: blue;
+   
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+#one, #three{
+    border: 2px solid green;
+}
+
+#h1 {
+  border-color: blue red black white;
+}
+a:link {
+    color: brown;
+
+}
+a:hover{
+    color: blue;
+}
+a:visited{
+    color: darkgreen;
+}

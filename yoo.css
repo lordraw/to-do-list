@@ -1,0 +1,31 @@
+/* .container{
+    display: flex;
+    flex-direction: row;
+    flex-shrink: 20px 10px 10px;
+    background-color: aqua;
+    margin: 20px 2px 20px 20px;
+    padding: 10px 10px 10px 10px;
+
+}
+.container> div{
+    background-color: whitesmoke;
+    margin: 20px 20px 20px 20px;
+    padding: 10px 10px 10px 10px;
+
+    
+} */
+
+.container{
+    display: flex;
+    flex-direction: row;
+    background-color: brown;
+    margin: 20px 40px 20px 40px;
+    padding: 40px 20px 40px 20px;
+
+}
+
+.container> div{
+    background-color: rgb(178, 88, 88);
+    margin: 40px 20px 40px 20px;
+    padding: 20px 20px 20px 20px;
+}

@@ -1,0 +1,145 @@
+body{
+    background-c0px;
+    z-index: 2;
+ }
+ .child3{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+    top: 150px;
+    left: 220px;
+    z-index: 1;
+ }olor: rgb(244, 244, 244); color: rgba(148, 128, 128);
+
+h1{
+    background-color: rgb(246, 246, 246); color: rgb(39, 5, 5);
+    text-align: center;
+}
+.first-heading{
+background-color: rgb(255, 255, 255);
+text-align: center;
+width: 30;
+height: 40;
+padding: 35;
+margin: 45px;
+border: 10px solid rgb(0, 0, 0);
+color: black;
+}
+
+.second-heading{
+    background-color: rgb(42, 122, 165);
+
+    text-align: center;
+    width: 30;
+    height: 40;
+    padding: 37;
+    margin: 45px;
+    border: 10px solid rgb(85, 94, 170);
+    color: #000000;
+}
+.classes{
+    background-color: rgb(204, 204, 204);
+    text-align: center;
+    width: 30;
+    height: 40;
+    padding: 30;
+    margin: 45px;
+    border: 10px;
+    
+}
+.bloclk div{
+ background-color: rgb(17, 16, 16);
+ color: blue;
+ border: 1px solid black;
+ padding: auto;
+ margin: auto;
+
+}
+.inline div{
+    background-color: black;
+    width: 300;
+    height: 300;
+}
+.inline div{
+background-color: blanchedalmond;
+color: rgb(131, 131, 148);
+border: 1px solid blue;
+width: 30;
+height: 30;
+/* margin: 10;
+padding: 5px; */
+display: inline;}
+
+.positioning {
+background-color: rgb(255, 255, 255);
+color: rgb(34, 34, 47);
+border: 5px solid rgb(106, 106, 113);
+display:flex;
+
+}
+.positioning {
+    background-color: #000000;
+    width: 40px;
+    height: 40px;
+    color: rgb(173, 3, 3);
+    padding: 50px;
+    margin: 50px;
+   text-align: top;
+   position: relative;
+}
+ .box2{
+    position: fixed;
+    top: 10px;
+    border: 5px solid brown;
+    width: 300px;
+    height: 300px;
+    
+ }
+
+ .ancestor {
+    /* this is the nearest positioned ancestor */
+    background-color: aliceblue;
+    width: 400px;
+    height: 400px;
+    margin: 50px;
+ }
+
+ .parent {
+    background-color: aliceblue;
+    width: 300px;
+    height: 300px;
+    margin: 30;
+ }
+
+ .parents{
+    width: 200px;
+    height: 200px;
+    position: relative;
+    top: 50px;
+ }
+
+.child1{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+    top: 70px;
+    left: 80px;
+    z-index: 1;
+ }
+
+ .child2{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-color: goldenrod;
+    top: 120px;
+    left: 13
+}
+
+.box{
+    background-color: black;
+    width: 200px;
+    height: 200px;
+}
